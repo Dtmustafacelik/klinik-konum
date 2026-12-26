@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>Konuma yönlendiriliyor</title>
+    <script type="module" src="./src/redirect.ts"></script>
+  </head>
+  <body class="redirect-body">
+    <main class="redirect-card">
+      <p class="eyebrow">Konum</p>
+      <h1>Harita açılıyor</h1>
+      <p id="status">Konum bilgisi alınıyor…</p>
+      <div class="map-links">
+        <a id="google-maps" class="button-link" href="#" hidden>Google Haritalar</a>
+        <a id="apple-maps" class="button-link secondary" href="#" hidden>Apple Haritalar</a>
+      </div>
+    </main>
+  </body>
+</html>
