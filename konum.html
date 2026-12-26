@@ -3,19 +3,65 @@
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0a243e" />
     <meta name="robots" content="noindex" />
-    <title>Konuma yönlendiriliyor</title>
-    <script type="module" src="./src/redirect.ts"></script>
+    <title>Mustafa Çelik · Diş Hekimi</title>
+    <script type="module" src="./src/konum.ts"></script>
   </head>
-  <body class="redirect-body">
-    <main class="redirect-card">
-      <p class="eyebrow">Konum</p>
-      <h1>Harita açılıyor</h1>
-      <p id="status">Konum bilgisi alınıyor…</p>
-      <div class="map-links">
-        <a id="google-maps" class="button-link" href="#" hidden>Google Haritalar</a>
-        <a id="apple-maps" class="button-link secondary" href="#" hidden>Apple Haritalar</a>
+  <body class="tanitim">
+    <main class="tanitim-sayfa">
+      <div class="portre">
+        <img
+          src="./src/foto/mustafa-celik-800.webp"
+          srcset="./src/foto/mustafa-celik-800.webp 800w, ./src/foto/mustafa-celik-1400.webp 1400w"
+          sizes="(min-width: 800px) and (orientation: landscape) 46vw, 100vw"
+          width="800"
+          height="1057"
+          fetchpriority="high"
+          alt="Beyaz önlüğüyle diş hekimi Mustafa Çelik"
+        />
+        <svg class="kavis kavis-alt" viewBox="0 0 400 80" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="gumus" x1="0" x2="1" y1="0" y2="0">
+              <stop offset="0" stop-color="#8a8f9c" />
+              <stop offset="0.38" stop-color="#d3d6de" />
+              <stop offset="0.7" stop-color="#8a8f9c" />
+              <stop offset="1" stop-color="#b9bdc8" />
+            </linearGradient>
+          </defs>
+          <path fill="url(#gumus)" d="M0 62C130 62 285 50 400 0V80H0Z" />
+          <path fill="#0a243e" d="M0 67C140 67 300 58 400 14V80H0Z" />
+          <path fill="#fff" d="M0 69C140 69 300 64 400 26V80H0Z" />
+        </svg>
+        <svg class="kavis kavis-yan" viewBox="0 0 80 400" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="gumus-dik" x1="0" x2="0" y1="0" y2="1">
+              <stop offset="0" stop-color="#b9bdc8" />
+              <stop offset="0.3" stop-color="#8a8f9c" />
+              <stop offset="0.62" stop-color="#d3d6de" />
+              <stop offset="1" stop-color="#8a8f9c" />
+            </linearGradient>
+          </defs>
+          <path fill="url(#gumus-dik)" d="M62 0C62 130 50 285 0 400H80V0Z" />
+          <path fill="#0a243e" d="M67 0C67 140 58 300 14 400H80V0Z" />
+          <path fill="#fff" d="M69 0C69 140 64 300 26 400H80V0Z" />
+        </svg>
+      </div>
+
+      <div class="bilgi">
+        <h1>Mustafa Çelik</h1>
+        <p class="unvan">Diş Hekimi</p>
+        <p id="tanitim" class="tanitim-metni" aria-live="polite">Klinik bilgisi yükleniyor…</p>
+        <address id="adres" hidden></address>
+        <a id="harita" class="harita-dugmesi" hidden>
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+            <path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z" />
+          </svg>
+          Haritada aç
+        </a>
+        <a id="diger-harita" class="diger-harita" hidden></a>
+        <button id="yenile" class="harita-dugmesi" type="button" hidden>Yeniden dene</button>
       </div>
     </main>
   </body>

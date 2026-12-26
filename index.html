@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Kartvizitteki QR kod, klinik konumu değişse de aynı kalan yönlendirme adresine gider." />
+    <meta name="description" content="Kartvizitteki QR kod, klinik konumu değişse de aynı kalan tanıtım sayfasına gider." />
     <title>Kartvizit konum QR</title>
     <script type="module" src="./src/main.ts"></script>
   </head>
@@ -13,8 +13,8 @@
       <p class="eyebrow">Mustafa Çelik · Diş Hekimi</p>
       <h1>QR aynı kalır, konum değişir</h1>
       <p class="lead">
-        Kartvizitteki kod doğrudan haritaya değil, bu sabit adrese gider.
-        Klinik değişince yalnızca hedef güncellenir; basılı kartlar aynı kalır.
+        Kartvizitteki kod doğrudan haritaya değil, Mustafa Çelik’in tanıtım sayfasına gider;
+        harita oradaki düğmeyle açılır. Klinik değişince yalnızca hedef güncellenir; basılı kartlar aynı kalır.
       </p>
 
       <p id="local-note" class="note" hidden>
@@ -50,6 +50,7 @@
         <ol>
           <li><code>public/hedef.json</code> dosyasını açın.</li>
           <li><code>klinik</code> ve <code>adres</code> alanlarını yeni kliniğe göre yazın.</li>
+          <li>Sayfadaki tanıtım cümlesini <code>tanitim</code> alanında değiştirin.</li>
           <li>Google Haritalar bağlantısını <code>harita</code> alanına, kliniğin koordinatını <code>enlem</code> ve <code>boylam</code> alanlarına yazın. Apple Haritalar bu koordinatla açılır.</li>
           <li>Aynı ücretsiz yayını güncelleyin. Kartvizitteki QR’ı değiştirmeyin.</li>
         </ol>

@@ -73,7 +73,7 @@ canvas {
   background: white;
 }
 
-button, .button-link {
+button {
   appearance: none;
   border: 0;
   border-radius: 999px;
@@ -107,12 +107,6 @@ button, .button-link {
   margin-left: 4px;
 }
 
-.button-link.secondary {
-  background: white;
-  color: var(--navy);
-  border: 1px solid var(--navy);
-}
-
 .note, .error {
   margin: 0 0 16px;
   padding: 12px 14px;
@@ -131,21 +125,6 @@ code {
   background: #eef3f8;
   padding: 0.1em 0.35em;
   border-radius: 6px;
-}
-
-.redirect-body {
-  display: grid;
-  place-items: center;
-  padding: 24px;
-}
-
-.redirect-card {
-  width: min(440px, 100%);
-  padding: 28px;
-  background: white;
-  border-radius: 20px;
-  border: 1px solid var(--line);
-  text-align: center;
 }
 
 @media (max-width: 720px) {

@@ -1,5 +1,6 @@
 export type Hedef = {
   klinik: string;
+  tanitim: string;
   adres: string;
   harita: string;
   enlem: number | null;
@@ -79,6 +80,7 @@ export async function loadHedef(): Promise<Hedef> {
   const data = (await response.json()) as Partial<Hedef>;
   return {
     klinik: typeof data.klinik === "string" ? data.klinik : "",
+    tanitim: typeof data.tanitim === "string" ? data.tanitim.trim() : "",
     adres: typeof data.adres === "string" ? data.adres : "",
     harita: typeof data.harita === "string" ? data.harita : "",
     enlem: typeof data.enlem === "number" ? data.enlem : null,
